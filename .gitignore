@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+.vscode/
+*.log
+# keep the wrapper jar so ./gradlew works for everyone
+!gradle/wrapper/gradle-wrapper.jar

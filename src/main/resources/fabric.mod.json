@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpblur",
+  "version": "${version}",
+  "name": "PvP Blur",
+  "description": "Camera-turn motion blur and soft frame blending, tuned for PvP. Configure with /pvpblur.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pvpblur.PvpBlurClient"] },
+  "mixins": [ { "config": "pvpblur.mixins.json", "environment": "client" } ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21 <=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
